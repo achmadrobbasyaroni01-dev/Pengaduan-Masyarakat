@@ -1,0 +1,47 @@
+/*
+ * ============================================================
+ *  SATU-SATUNYA FILE UNTUK MENGUBAH TAMPILAN (warna, font, sudut)
+ * ============================================================
+ *  Semua komponen memakai nama token di bawah (bg-primary,
+ *  text-ink, border-line, dst.), tidak ada kode warna lain di
+ *  kode program. Ganti nilai di sini, seluruh situs ikut berubah.
+ *
+ *  Palet aktif: Biru Embun.
+ */
+@theme {
+  /* Warna utama */
+  --color-primary: #3b6fb6;         /* tombol, link, ikon merek */
+  --color-primary-hover: #2f5a96;   /* tombol saat disorot */
+  --color-primary-tint: #eaf2fb;    /* latar section, menu aktif */
+  --color-accent: #f4a98a;          /* tombol "Ajukan Pengaduan" (teks di atasnya: ink) */
+  --color-on-primary: #ffffff;      /* teks di atas warna solid (tombol primary, badge Terlambat) */
+  --color-on-dark: #ffffff;         /* teks di atas permukaan gelap (hero, footer) */
+
+  /* Permukaan dan teks */
+  --color-canvas: #f8fafc;          /* latar halaman */
+  --color-surface: #ffffff;         /* kartu, tabel, navbar */
+  --color-ink: #1f2a37;             /* teks utama */
+  --color-muted: #64748b;           /* teks sekunder */
+  --color-line: #e2e8f0;            /* garis dan border */
+
+  /* Warna status pengaduan */
+  --color-status-queue: #64748b;     /* Menunggu Verifikasi, Menunggu Penugasan */
+  --color-status-review: #0891b2;    /* Sedang Diverifikasi, Diterima */
+  --color-status-paused: #7c3aed;    /* Menunggu Musyawarah / Anggaran */
+  --color-status-progress: #d97706;  /* Sedang Dikerjakan */
+  --color-status-validate: #0f766e;  /* Menunggu Validasi */
+  --color-status-fix: #ea580c;       /* Perlu Perbaikan */
+  --color-status-done: #16a34a;      /* Selesai */
+  --color-status-rejected: #b91c1c;  /* Ditolak, pesan error */
+  --color-status-late: #dc2626;      /* Badge Terlambat */
+
+  /* Bentuk */
+  --radius-card: 0.75rem;
+  --radius-field: 0.5rem;
+}
+
+/* Font diambil dari next/font di src/app/layout.tsx */
+@theme inline {
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-heading: var(--font-jakarta), ui-sans-serif, system-ui, sans-serif;
+}

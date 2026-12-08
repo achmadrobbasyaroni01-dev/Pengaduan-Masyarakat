@@ -1,0 +1,23 @@
+# Dependencies
+node_modules
+
+# Next.js build output
+.next
+out
+next-env.d.ts
+*.tsbuildinfo
+
+# Logs
+*.log
+npm-debug.log*
+
+# Environment & secrets (JANGAN pernah commit)
+.env
+.env.*
+!.env.example
+
+# Cache, testing, dan OS
+coverage
+.vercel
+.DS_Store
+Thumbs.db

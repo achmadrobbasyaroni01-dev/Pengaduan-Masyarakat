@@ -1,6 +1,16 @@
-# Website Profil Desa dan Sistem Pengaduan Masyarakat
+# Pengaduan Masyarakat
 
-Next.js (App Router) + Tailwind CSS v4 + Supabase.
+Website profil desa sekaligus sistem pengaduan masyarakat, dibangun dengan Next.js (App Router), Tailwind CSS v4, dan Supabase.
+
+## Teknologi
+
+- Next.js 15 (App Router) + React 19 + TypeScript
+- Tailwind CSS v4
+- Supabase (Auth, PostgreSQL, Row Level Security, Storage)
+- `zod` untuk validasi dan `lucide-react` untuk ikon
+
+## Riwayat pengembangan
+
 **Fase 1:** fondasi, halaman publik, pengaduan warga, login panel, dashboard.
 **Fase 2a:** halaman detail pengaduan dan seluruh aksi admin.
 **Fase 2b:** alur petugas lengkap, pengelolaan, laporan, profil akun, dan tampilan panel yang diperbarui.
@@ -78,7 +88,7 @@ Prasyarat: Node.js 20 atau lebih baru, dan akun Supabase.
 1. **Buat proyek Supabase** di supabase.com.
 2. **Siapkan database.** Di dashboard buka *SQL Editor*, tempel seluruh isi
    `supabase/setup-lengkap.sql`, lalu Run. (Bila database sudah dibuat dari versi sebelumnya, cukup jalankan
-   `supabase/migrations/0003_petugas_workflow.sql`.) File ini sudah menggabungkan migrasi 0001, 0002, dan data awal,
+   `supabase/migrations/0004_progres_publik.sql`.) File ini sudah menggabungkan migrasi 0001 sampai 0004 dan data awal,
    serta **aman dijalankan berulang** (objek yang sudah ada dilewati, tidak ada data yang dihapus).
    Bila muncul peringatan "destructive operations", pilih Run: itu hanya karena kata `drop policy`.
 3. **Isi `.env.local`** (contohnya ada di `.env.example`). Salin URL proyek, *publishable key*, dan
@@ -156,7 +166,7 @@ src/
 public/images/       gambar hero, peta, dan foto perangkat desa
 supabase/
   setup-lengkap.sql   jalankan ini (gabungan, aman diulang)
-  migrations/0001, 0002, 0003   versi terpisah (0003 = alur petugas)
+  migrations/0001-0004  versi terpisah (0003 = alur petugas, 0004 = progres publik)
   reset-database.sql  HAPUS semua objek project (data hilang)
   seed.sql
 ```

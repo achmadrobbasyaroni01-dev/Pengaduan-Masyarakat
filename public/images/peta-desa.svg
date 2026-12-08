@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" role="img" aria-label="Contoh peta desa">
+  <rect width="1600" height="1000" fill="#eef2f6"/>
+  <!-- lahan -->
+  <g fill="#dbe8d3">
+    <rect x="80" y="90" width="420" height="260" rx="28"/>
+    <rect x="1020" y="80" width="480" height="230" rx="28"/>
+    <rect x="1080" y="640" width="420" height="270" rx="28"/>
+    <rect x="90" y="700" width="380" height="220" rx="28"/>
+  </g>
+  <g stroke="#c4d8ba" stroke-width="3" fill="none">
+    <path d="M100 150H480M100 210H480M100 270H480M100 330H480"/>
+    <path d="M1040 140H1480M1040 200H1480M1040 260H1480"/>
+    <path d="M1100 700H1480M1100 760H1480M1100 820H1480M1100 880H1480"/>
+    <path d="M110 760H450M110 820H450M110 880H450"/>
+  </g>
+  <!-- sungai -->
+  <path d="M-20 520C200 470 330 600 560 560S900 430 1120 500 1480 560 1640 470" fill="none" stroke="#bcd6ee" stroke-width="46" stroke-linecap="round"/>
+  <path d="M-20 520C200 470 330 600 560 560S900 430 1120 500 1480 560 1640 470" fill="none" stroke="#d3e6f6" stroke-width="30" stroke-linecap="round"/>
+  <!-- jalan -->
+  <g fill="none" stroke="#ffffff" stroke-width="22" stroke-linecap="round">
+    <path d="M800 -10V1010"/>
+    <path d="M-10 400H1610"/>
+    <path d="M800 400C980 330 1100 360 1280 330"/>
+    <path d="M800 640C640 700 520 690 330 640"/>
+  </g>
+  <g fill="none" stroke="#cbd5e1" stroke-width="2" stroke-linecap="round">
+    <path d="M800 -10V1010"/><path d="M-10 400H1610"/>
+  </g>
+  <!-- batas dusun -->
+  <g fill="none" stroke="#3b6fb6" stroke-width="4" stroke-dasharray="18 12">
+    <path d="M800 40V960"/><path d="M60 520H1540"/>
+  </g>
+  <!-- rumah -->
+  <g fill="#94a3b8">
+    <rect x="560" y="430" width="26" height="22" rx="3"/><rect x="600" y="430" width="26" height="22" rx="3"/>
+    <rect x="640" y="430" width="26" height="22" rx="3"/><rect x="560" y="340" width="26" height="22" rx="3"/>
+    <rect x="620" y="340" width="26" height="22" rx="3"/><rect x="900" y="430" width="26" height="22" rx="3"/>
+    <rect x="940" y="430" width="26" height="22" rx="3"/><rect x="980" y="430" width="26" height="22" rx="3"/>
+    <rect x="900" y="340" width="26" height="22" rx="3"/><rect x="960" y="340" width="26" height="22" rx="3"/>
+    <rect x="560" y="700" width="26" height="22" rx="3"/><rect x="620" y="700" width="26" height="22" rx="3"/>
+    <rect x="900" y="700" width="26" height="22" rx="3"/><rect x="960" y="700" width="26" height="22" rx="3"/>
+  </g>
+  <!-- balai desa -->
+  <rect x="730" y="326" width="56" height="48" rx="6" fill="#3b6fb6"/>
+  <text x="758" y="312" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#2f5a96">Balai Desa</text>
+  <!-- label dusun -->
+  <g font-family="Arial, sans-serif" font-weight="700" fill="#1f2a37" text-anchor="middle">
+    <text x="400" y="230" font-size="34">Dusun 1</text>
+    <text x="1200" y="230" font-size="34">Dusun 2</text>
+    <text x="400" y="800" font-size="34">Dusun 3</text>
+    <text x="1200" y="800" font-size="34">Dusun 4</text>
+  </g>
+  <text x="800" y="975" text-anchor="middle" font-family="Arial, sans-serif" font-size="26" fill="#64748b">Contoh peta. Ganti dengan gambar peta desa kamu (public/images/peta-desa.svg atau .jpg).</text>
+</svg>
